@@ -1,2 +1,2 @@
 # osquery-scripts-dfir
-Osquery useful scritps for Digital Forensic and Incident Response
+Osquery useful scripts for Digital Forensic and Incident Response
